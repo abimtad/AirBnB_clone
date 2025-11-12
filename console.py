@@ -2,6 +2,8 @@
 
 """Defines the HBnB console."""
 
+import utils.transport
+import utils.session
 import ast
 import cmd
 import re
